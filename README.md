@@ -86,10 +86,21 @@ The dashboard features a custom left-hand navigation panel allowing seamless swi
 ---
 
 ## 📸 Screenshots
-- **Home Page**: `![Home](home.jpg)`
-- **Sales & Profit Overview**: `![Sales & Profit](sales_profit.jpg)`
-- **Customer & Product Analysis**: `![Customer & Product](customer_product.jpg)`
-- **Shipping Analysis**: `![Shipping Analysis](shipping.jpg)`
-- **Data Model**: `![Data Model](data_model.png)`
+
+### 🏠 Home Page
+![Home](home.jpg)
+
+### 🏷️ Sales & Profit Overview
+![Sales & Profit](sales_profit.jpg)
+
+### 👥 Customer & Product Analysis
+![Customer & Product](customer_product.jpg)
+
+### 🚚 Shipping Analysis
+![Shipping Analysis](shipping.jpg)
+
+### 🗄️ Data Model
+![Data Model](data_model.png)
+
 
 
