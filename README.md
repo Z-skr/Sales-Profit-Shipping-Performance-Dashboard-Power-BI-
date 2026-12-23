@@ -1,6 +1,6 @@
 # 📊 Sales, Profit & Shipping Performance Dashboard (Power BI)
 
-![Dashboard Demo](images/dashboard_demo.gif)
+![Dashboard Demo](dashboard_demo.gif)
 
 ## 📌 Project Overview
 An end-to-end Business Intelligence project built with **Microsoft Power BI** using the **Superstore dataset from Kaggle**. The workflow covers data cleaning and preprocessing in Power Query, star-schema data modeling, custom DAX calculated columns and measures, and interactive dashboard design.
@@ -86,10 +86,10 @@ The dashboard features a custom left-hand navigation panel allowing seamless swi
 ---
 
 ## 📸 Screenshots
-- **Home Page**: `![Home](home.png)`
-- **Sales & Profit Overview**: `![Sales & Profit](sales_profit.png)`
-- **Customer & Product Analysis**: `![Customer & Product](customer_product.png)`
-- **Shipping Analysis**: `![Shipping Analysis](shipping.png)`
+- **Home Page**: `![Home](home.jpg)`
+- **Sales & Profit Overview**: `![Sales & Profit](sales_profit.jpg)`
+- **Customer & Product Analysis**: `![Customer & Product](customer_product.jpg)`
+- **Shipping Analysis**: `![Shipping Analysis](shipping.jpg)`
 - **Data Model**: `![Data Model](data_model.png)`
 
 
